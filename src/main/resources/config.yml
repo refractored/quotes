@@ -1,0 +1,18 @@
+# in seconds
+refresh-interval: 3600 # 1 hour
+quote-format: "<italic><gray>\"%quote%\"%author%"
+# Used if an author is provided.
+author-format: " - %author%"
+wrap-length: 50
+quotes:
+  - text: "If your redstone isn’t working try placing water down to cool it off."
+    author: "SatansMakeupbag"
+  - text: "Buy ranks"
+    author: "Albert Einstein"
+  # Technoblade sun tzu quotes lol
+  - text: "Whatever you do, don't show all your techniques on a YouTube video. You fool, you moron."
+    author: "Sun Tzu, The Art Of War"
+  - text: "All war is deception."
+    author: "Sun Tzu, The Art Of War"
+  - text: "All men can see the tactics whereby I conquer, But what none can see is the strategy out of which victory is evolved."
+    author: "Sun Tzu, The Art Of War"

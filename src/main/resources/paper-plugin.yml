@@ -1,0 +1,11 @@
+name: quotes
+version: '1.0-SNAPSHOT'
+main: rocks.balls.quotes.QuotesPlugin
+api-version: '1.21'
+authors:
+  - refractored
+dependencies:
+  server:
+    PlaceholderAPI:
+      load: BEFORE
+      required: true
